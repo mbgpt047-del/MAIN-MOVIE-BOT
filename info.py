@@ -17,7 +17,7 @@ BOT_TOKEN = environ.get('BOT_TOKEN', "8534127833:AAER8RM_3hhPkvuAMfhXDjlxiaDCPXM
 
 
 # This Pictures Is For Start Message Picture, You Can Add Multiple By Giving One Space Between Each.
-PICS = (environ.get('PICS', 'https://files.catbox.moe/tdkssu.jpg')).split()
+PICS = (environ.get('PICS', 'https://files.catbox.moe/h39aw0.jpg')).split()
 
 
 # Admins & Users
@@ -196,6 +196,7 @@ else:
 # Don't Remove Credit @VJ_Bots
 # Subscribe YouTube Channel For Amazing Bot @Tech_VJ
 # Ask Doubt on telegram @KingVJ01
+
 
 
 
