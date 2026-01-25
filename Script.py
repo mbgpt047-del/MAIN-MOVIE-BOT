@@ -12,7 +12,7 @@ class script(object):
 ⭐️ 𝘔𝘰𝘷𝘪𝘦𝘴 • 𝘙𝘢𝘵𝘪𝘯𝘨𝘴 • 𝘙𝘦𝘷𝘪𝘦𝘸𝘴  
 🎞 𝘋𝘦𝘵𝘢𝘪𝘭𝘦𝘥 𝘐𝘯𝘧𝘰 • 𝘚𝘮𝘢𝘳𝘵 𝘙𝘦𝘤𝘰𝘮𝘮𝘦𝘯𝘥𝘢𝘵𝘪𝘰𝘯𝘴
 
-𝐏𝐎𝐖𝐄𝐑𝐄𝐃 𝐁𝐘 : @The_Movie_Mania
+𝐏𝐎𝐖𝐄𝐑𝐄𝐃 𝐁𝐘 : <a href='https://t.me/The_Movie_Mania'>𝐓𝐇𝐄 𝐌𝐎𝐕𝐈𝐄 𝐌𝐀𝐍𝐈𝐀</a> 
 
 🔍 𝘛𝘺𝘱𝘦 𝘢 𝘮𝘰𝘷𝘪𝘦 𝘯𝘢𝘮𝘦 𝘵𝘰 𝘣𝘦𝘨𝘪𝘯…!!</b>"""
 
@@ -761,6 +761,7 @@ Example:- /set_caption 📕 File Name: {filename}
 
 
     
+
 
 
 
