@@ -39,7 +39,7 @@ TRY_AGAIN_BTN = bool(environ.get('TRY_AGAIN_BTN', True)) # Set True Or False (Th
 # This Is Force Subscribe Channel, also known as Auth Channel 
 # auth_channel = environ.get('AUTH_CHANNEL', '-1003787461647') # give your force subscribe channel id here else leave it blank
 # AUTH_CHANNEL = int(auth_channel) if auth_channel and id_pattern.search(auth_channel) else None
-auth_channels = environ.get('AUTH_CHANNEL', '-1003787461647 -1003368424033')
+auth_channels = environ.get('AUTH_CHANNEL', '-1003787461647,-1003368424033')
 AUTH_CHANNEL = [
     int(ch) for ch in auth_channels.split()
     if ch and id_pattern.search(ch)
