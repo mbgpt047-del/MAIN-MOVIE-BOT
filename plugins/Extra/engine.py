@@ -5,7 +5,7 @@
 import openai
 
 async def ai(query):
-    openai.api_key = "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" #Your openai api key
+    openai.api_key = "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" #Your openai api key
     response = openai.Completion.create(engine="text-davinci-002", prompt=query, max_tokens=100, n=1, stop=None, temperature=0.9, timeout=5)
     return response.choices[0].text.strip()
      
